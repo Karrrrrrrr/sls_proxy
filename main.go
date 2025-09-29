@@ -81,7 +81,7 @@ func send(logs *v1.LogGroup) error {
 		return err
 	}
 	if do.StatusCode/100 != 2 {
-		fmt.Println(do.StatusCode, string(all))
+		log.Println(do.StatusCode, string(all))
 	}
 	return nil
 }
