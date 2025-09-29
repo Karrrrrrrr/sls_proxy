@@ -16,7 +16,7 @@ import (
 	"github.com/google/uuid"
 	"github.com/pierrec/lz4/v4"
 
-	v1 "sls_server/v1"
+	v1 "sls_loki_proxy/v1"
 )
 
 const (
